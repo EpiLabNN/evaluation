@@ -23,22 +23,6 @@ Inputs are matching beta targets, predictions, and `(n_outbreaks, 21)` reported
 daily new-infection counts. Each estimator exposes `predict(X)`. Preserve the same
 row order and outbreak identities when comparing methods or making figures.
 
-## What the team should do next
-
-- [ ] Agree on final seeds, the low-case threshold, reporting conditions, and the
-  comparison protocol before inspecting final test results.
-- [ ] Confirm training and preprocessing use training rows, settings are selected
-  with validation rows, and both methods receive identical held-out test rows.
-- [ ] After settings are frozen, run the agreed full 5,000-outbreak experiments
-  across multiple seeds. Keep smoke runs separate from final evidence.
-- [ ] Compare MAE and inference time; include RMSE and variation across seeds.
-- [ ] Examine low-case outbreaks and the paired 50% reporting condition. Record
-  the actual reporting rate and each method's assumed reporting rate.
-- [ ] Check whether the neural network achieves at least 10% lower MAE using
-  `100 * (baseline_MAE - neural_MAE) / baseline_MAE`. Report the result even if it falls short.
-- [ ] Review unexpectedly large errors with the relevant component owner and
-  hand the final tables, predictions, and interpretation to Nicolas.
-
 ## Run and inspect
 
 Run from the EpiLab workspace root after the [shared setup](../README.md):
